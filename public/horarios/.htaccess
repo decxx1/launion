@@ -1,0 +1,5 @@
+# El navegador debe consultar al servidor en cada visita, para que
+# los cambios de horarios se vean al instante (si no cambió nada, responde 304).
+<IfModule mod_headers.c>
+	Header set Cache-Control "no-cache, must-revalidate"
+</IfModule>
